@@ -63,6 +63,3 @@ Open `tableau/workbook.twbx` in Tableau Desktop or Tableau Public. The data is p
 ## Data sources
 - World Bank. *World Development Indicators.* https://databank.worldbank.org/source/world-development-indicators
 - World Bank. *Country and Lending Groups* (FY2027). https://datahelpdesk.worldbank.org/knowledgebase/articles/906519
-
-## AI use
-Claude (Anthropic) was used to guide the Tableau chart and dashboard construction, check literature sources, and draft and edit the report. The team ran all analyses and checked every reported value.
